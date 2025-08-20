@@ -1,0 +1,12 @@
+# Paths
+raw_data: data/raw/ncr_ride_bookings.csv
+interim_data: data/interim/
+processed_data: data/processed/
+figures: reports/figures/
+
+# Target variable (edit if your column name differs)
+target: is_cancelled
+
+# Optional: feature hints (edit later as you model)
+numeric_features: []
+categorical_features: []
